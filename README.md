@@ -48,8 +48,15 @@ Total Inventory Value: $174500.00
 
 ## About
 
-University team project (five students) for a data structures course. My part was the
-low-stock view, `viewLowStock()`.
+University team project for a data structures course.
+
+| Team member | Part |
+|---|---|
+| Roaa Alhammad | `addItem()` |
+| Layla Aldahami | `updateStock()` |
+| Lamis Aldukhayyil | `searchItem()` |
+| Wafaa Alluhidan | `viewLowStock()` |
+| Wareef Alsuwayeh | `generateReport()` |
 
 The source file was restored from the code shown in the project presentation. The
 `Item` struct, the class declaration and the end-of-input check in the menu were
